@@ -16,6 +16,12 @@ I'm a passionate Full Stack Software Engineer based in Toulouse, building scalab
 
 ---
 
+## 🏃 Side projects
+
+- **[TTT Chrono](https://ttt-chrono.juulieen.fr/)**: race timing for backyard ultras, with NFC wristbands, several phones, offline-first PWA and live results (SvelteKit, Bun, SQLite). Built for my running club, Run Event 86. See the [past races and results](https://ttt-chrono.juulieen.fr/races).
+
+---
+
 ## 📈 GitHub Stats
 
 <!-- To enable when stat from org are available -->
