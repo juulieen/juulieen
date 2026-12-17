@@ -19,6 +19,7 @@ I'm a passionate Full Stack Software Engineer based in Toulouse, building scalab
 ## 🏃 Side projects
 
 - **[TTT Chrono](https://ttt-chrono.juulieen.fr/)**: race timing for backyard ultras, with NFC wristbands, several phones, offline-first PWA and live results (SvelteKit, Bun, SQLite). Built for my running club, Run Event 86. See the [past races and results](https://ttt-chrono.juulieen.fr/races).
+- **[Tracebeat](https://juulieen.github.io/tracebeat/)** turns GPX tracks into vertical videos, switching routes on the beat. Built with TypeScript, Web Audio and WebCodecs. [Source code](https://github.com/juulieen/tracebeat).
 
 ---
 
